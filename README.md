@@ -1,15 +1,30 @@
-# 💫 About Me:
-🔭 I’m currently working on web development 
+# Piyush Rastogi
 
+**Founder & Lead Developer at Josmith Services**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=piyushrastogi170&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=piyushrastogi170&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=piyushrastogi170&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I founded Josmith Services in 2020 and lead engineering across full-stack web applications, SaaS, e-commerce, AI workflow automation, Android apps, and Chrome extensions. I work with clients in India and internationally, from defining the problem through deployment and ongoing support.
 
----
-[![](https://visitcount.itsvg.in/api?id=piyushrastogi170&icon=0&color=0)](https://visitcount.itsvg.in)
+[Josmith Services](https://josmithservices.com/) · [Portfolio](https://josmithservices.com/portfolio) · [LinkedIn](https://www.linkedin.com/in/piyushrastogilmp/) · [Discuss a project](https://josmithservices.com/contact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Selected work
+
+- **Gold Nova ERP** — A multi-tenant Laravel platform for jewellery retail, with branch operations, billing, and automated backups. [Case study](https://josmithservices.com/portfolio/gold-nova-erp-saas-platform)
+- **CaptionKaro** — A browser-based caption editor with AI transcription, timing controls, and video export. [Case study](https://josmithservices.com/portfolio/captionkaro)
+- **Josmith-SMS** — A self-hosted Android SMS gateway built on the open-source textbee project, with webhook and MCP integrations. [Case study](https://josmithservices.com/portfolio/josmith-sms-android-gateway)
+- **Chrome browser utilities** — Manifest V3 extensions for page capture and colour picking. [GitHub repository](https://github.com/piyushrastogi170/Chrome-Extentions)
+
+## Technical skills
+
+| Area | Technologies and skills |
+| --- | --- |
+| Languages & web fundamentals | PHP, Python, JavaScript, TypeScript, Kotlin, Java, SQL, HTML, CSS, XML, shell scripting |
+| Frontend & UI | React, Next.js, Tailwind CSS, Alpine.js, Livewire, jQuery, Blade, Jinja, shadcn/ui, Vite, accessibility, responsive UI |
+| Backend & application architecture | Laravel, FastAPI, Flask, Node.js, REST APIs, webhooks, authentication with Laravel Sanctum, Socialite, NextAuth.js, OAuth and WebAuthn, multi-tenant SaaS |
+| Data & storage | MySQL, PostgreSQL, SQLite, libSQL, Redis, Supabase, Upstash, Eloquent, Prisma, SQLAlchemy, Alembic |
+| Android & browser extensions | Android SDK, AndroidX, Jetpack Compose, Navigation, Room, DataStore, Kotlin coroutines, Retrofit, OkHttp, Gradle, Firebase, ZXing, Chrome Extensions API, Manifest V3, service workers, content scripts |
+| AI, automation & media | n8n, Model Context Protocol (MCP), OpenAI and Groq APIs, Gemini, speech-to-text, text-to-speech (Edge TTS), FFmpeg, yt-dlp |
+| Payments & integrations | Razorpay, Meta WhatsApp Cloud API, Instagram and Facebook integrations, Google Drive, Sheets, Gmail and YouTube APIs, Web Push |
+| Motion, 3D & design | GSAP, Framer Motion, Three.js, React Three Fiber, Rapier, Spline, Rive, Lottie, Figma, Framer, Canva |
+| Development & operations | Git, GitHub Actions, Docker and Docker Compose, Apache, Cloudflare Workers, Vercel, Render, Uvicorn, Gunicorn, Sentry, npm, pnpm, Composer, PHPUnit, pytest, JUnit, ESLint |
+
+I also work with **C**. Technologies in my forked projects and experiments include **Express, NestJS, MongoDB, Mongoose, Electron, React Router, TanStack Query, Stripe, Twilio, Swagger/OpenAPI, Playwright, Jest, and Vitest**.
