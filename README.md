@@ -1,6 +1,6 @@
 # Piyush Rastogi
 
-**Founder & Lead Developer at Josmith Services**
+**Founder & CEO at Josmith Services**
 
 I founded Josmith Services in 2020 and lead engineering across full-stack web applications, SaaS, e-commerce, AI workflow automation, Android apps, and Chrome extensions. I work with clients in India and internationally, from defining the problem through deployment and ongoing support.
 
